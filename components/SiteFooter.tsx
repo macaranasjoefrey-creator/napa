@@ -106,28 +106,28 @@ export function SiteFooter() {
               </h3>
               <ul className="mt-4 space-y-2.5 text-sm">
                 <li>
-                  <Link href="/#about" className="text-slate-600 hover:text-slate-900 hover:underline">
+                  <Link href="/" className="text-slate-600 hover:text-slate-900 hover:underline">
+                    Home
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/about" className="text-slate-600 hover:text-slate-900 hover:underline">
                     About Us
                   </Link>
                 </li>
                 <li>
-                  <Link href="/#what-we-do" className="text-slate-600 hover:text-slate-900 hover:underline">
-                    What We Do
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/#testimonials" className="text-slate-600 hover:text-slate-900 hover:underline">
-                    Testimonials
-                  </Link>
-                </li>
-                <li>
                   <Link href="/#services" className="text-slate-600 hover:text-slate-900 hover:underline">
-                    Clinical Services
+                    Services
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/faq" className="text-slate-600 hover:text-slate-900 hover:underline">
+                    Frequently Asked Questions
                   </Link>
                 </li>
                 <li>
                   <Link href="/#contact" className="text-slate-600 hover:text-slate-900 hover:underline">
-                    Schedule a Tour
+                    Contact Us
                   </Link>
                 </li>
               </ul>
