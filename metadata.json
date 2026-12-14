@@ -1,0 +1,6 @@
+{
+  "name": "Napa Community Health Center",
+  "description": "Skilled nursing, post-acute rehabilitation, IV therapy, and compassionate residential care in Napa, California.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
